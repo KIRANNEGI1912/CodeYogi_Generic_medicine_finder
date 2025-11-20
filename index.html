@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>Medicine Finder</title>
+        <meta>
+        <link rel="stylesheet" href="style.css">
+         <script src="script.js" ></script>
+    </head>
+    <body onload="showSection('home')">
+
+    <div class="header">
+    <a href="#" onclick="showSection('home')">HOME</a>
+    <a href="#" onclick="showSection('about')">ABOUT</a>
+    <a href="#" onclick="showSection('contact')">CONTACT US</a>
+  </div>
+
+     
+   <div id="about" style="display:none; padding:20px; background:#f4f4f4; margin:10px 0; border:1px solid #ccc;">
+    <h2>About Me</h2>
+    <p>Hi I’m <strong>KIRAN NEGI</strong>, a passionate web developer and learner.</p>
+    <p>I am a <strong>B.Tech CSE student</strong> at College Of Engineering Roorkee, Uttarakhand.</p>
+    <p>I am currently in my <strong>4th year</strong> of B.Tech.</p>
+    <p>My hometown is in <strong>Pauri Garhwal, Uttarakhand</strong>, and currently I live in <strong>Roorkee, Uttarakhand</strong>.</p>
+    <p>I learned HTML, CSS, and JavaScript from <strong>CodeYogi</strong> with hands-on practice.
+I have worked on small projects that helped me understand responsive design and clean UI structure.
+These skills enable me to build functional and user-friendly web interfaces.
+I’m also enjoying learning more from <strong>CodeYogi</strong> as I continue improving my skills.</p>
+  </div>
+
+
+    
+    <div id="contact" style="display:none; padding:20px; background:#eef;">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:yourname@email.com">myname@email.com</a></p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+  </div>
+
+    <div id="home" >
+        <div class="container">
+        <div id="input">
+        <label for="medicine"> Medicine Name</label>
+<input type="text" id="medicine" name="medicine" oninput="filterProducts(event)">
+<div id="products"></div>
+<button id="altBtn" onclick="showAlternatives()" style="display:none;">Find Alternatives</button>
+    </div>
+</div>
+        
+        <div id="footer">
+        <div id="text">
+        <h1> WELCOME </h1>
+        <p>Welcome to the Generic Medicine Finder!</p>
+<p></p>We help you discover low-cost generic substitutes for expensive branded medicines.
+Our platform makes it easy to compare options, understand medicine details, and make smarter choices.
+Find trusted, affordable alternatives with just one click.</p>
+        </div>
+        <img src="https://content.jdmagicbox.com/comp/lucknow/l9/0522px522.x522.220327203038.d6l9/catalogue/prdhan-mantri-jan-aushadhi-kendra-lucknow-chemists-0fkvatjnq1.jpg" alt="Jan Aushadhi Kendra	">
+        </div>
+  </div>
+    </body>
+</html>
